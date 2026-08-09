@@ -1,0 +1,22 @@
+main:
+  ready: GPUI application bootstrap is ready.
+  open_settings: Open Settings
+
+settings:
+  title: Settings
+  appearance: Appearance
+  theme: Theme
+  dark_mode: Dark mode
+  dark_mode_description: Use the dark color theme across every application window.
+  language: Language
+  display_language: Display language
+  language_description: Choose the language used by the application interface.
+
+languages:
+  system: Follow system
+  en_us: English
+  zh_cn: Simplified Chinese
+
+tray:
+  open: Open Application
+  quit: Quit
